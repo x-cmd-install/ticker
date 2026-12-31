@@ -26,11 +26,11 @@ x install ticker
 
 ## OpenSSF Scorecard 评分
 
-总评分: **2.9 / 10**
+总评分: **2.5 / 10**
 
 评分最低的几项:
 
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
+- **Maintained** (0/10) — 0 commit(s) and 1 issue activity found in the last 90 days -- score normalized to 0
 - **Code-Review** (0/10) — Found 0/30 approved changesets -- score normalized to 0
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -47,22 +47,22 @@ x install ticker
 
 ## 流行度
 
-- **Star**: 6,290 · **Fork**: 348 · **开放 issue**: 230 · **贡献者**: 20
+- **Star**: 6,291 · **Fork**: 349 · **开放 issue**: 230 · **贡献者**: 20
 
 ## 累计统计
 
-- **发布数**: 75 · **已合并 PR**: 23 · **开放 PR**: 15 · **已关闭 issue**: 210 · **开放 issue**: 20 · **提交数**: 474
+- **发布数**: 75 · **已合并 PR**: 23 · **开放 PR**: 16 · **已关闭 issue**: 210 · **开放 issue**: 20 · **提交数**: 474
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 2 | 0 | 1 | 0 |
-| last60d | 2026-10-31 | 0 | 0 | 2 | 0 | 1 | 0 |
-| 90d | 2026-10-01 | 0 | 0 | 3 | 0 | 1 | 0 |
-| last180d | 2026-07-03 | 0 | 0 | 7 | 0 | 3 | 0 |
-| 360d | 2026-01-04 | 2 | 3 | 14 | 6 | 3 | 24 |
-| last720d | 2025-01-09 | 13 | 5 | 14 | 39 | 5 | 125 |
+| 30d | 2026-12-01 | 0 | 0 | 3 | 0 | 1 | 0 |
+| last60d | 2026-11-01 | 0 | 0 | 3 | 0 | 1 | 0 |
+| 90d | 2026-10-02 | 0 | 0 | 4 | 0 | 1 | 0 |
+| last180d | 2026-07-04 | 0 | 0 | 8 | 0 | 3 | 0 |
+| 360d | 2026-01-05 | 2 | 3 | 15 | 6 | 3 | 24 |
+| last720d | 2025-01-10 | 13 | 5 | 15 | 39 | 5 | 124 |
 
 ## Release 资产
 
@@ -90,4 +90,4 @@ ticker 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261230.yml` · 2026-12-30T06:03:22Z._
+_数据快照: `data/card/261231.yml` · 2026-12-31T06:04:29Z._
